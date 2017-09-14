@@ -25,5 +25,7 @@
 * Se realizaron pruebas manuales en la mayoría de las pantallas
 * Se encontraron fallos en al realizar pruebas manuales
 * Se realizó random testing en las tres aplicaciones y en todas se encontraron fallos
+* Se realizaron pruebas con lightouse a  aplicacion web
+* Se realizó un análisis de código estatico a la aplicaion web con codacy
 * Se realizaron pruebas manuales en EmmaLabs y se encontraron algunos fallos
 * Se preparó la presentación con los resultados encontrados
