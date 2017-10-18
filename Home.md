@@ -29,3 +29,31 @@
 * Se realizó un análisis de código estatico a la aplicaion web con codacy
 * Se realizaron pruebas manuales en EmmaLabs y se encontraron algunos fallos
 * Se preparó la presentación con los resultados encontrados
+
+### Septiembre 10
+* Se hizo una exploración exhaustiva de flujos de trabajo alternos Emmalabs
+* Se documentó el un comportamiento inusual al agregar insumos
+
+### Septiembre 17
+* Se hizo una exploración exhaustiva de flujos de trabajo alternos Calendula
+* Se ejecutó una prueba con 100.000 eventos aleatorios 
+
+### Septiembre 24
+* Se hizo una exploración exhaustiva de flujos de trabajo alternos Silectric
+* Se ejecutó una prueba con 100.000 eventos aleatorios
+
+### Octubre 1
+* Se realizaron pruebas manuales en Calendula para sobrepasar los limites de longitud de los campos
+* Se realizaron pruebas manuales en Silectric para sobrepasar los limites de longitud de los campos
+* Se documentaron los errores encontrados
+
+### Octubre 8
+* Se realizaron pruebas manuales en EmmaLabs para sobrepasar los limites de longitud de los campos
+* Se realizó una prueba con eventos aleatorios en EmmaLabs
+
+### Octubre 15
+* Se programó una una prueba para Calendula tipo “Robo” en FireBase Test Lab en un dispositivo virtual y en un dispositivo físico
+* Se programó una una prueba para Silectric tipo “Robo” en FireBase Test Lab en un dispositivo virtual y en un dispositivo físico
+* Se programó una escenario en Calabash que replica el error encontrado anteriormente en Calendula
+* Se programó una escenario en Calabash que replica el error encontrado anteriormente en Silectric
+* Se preparó la presentación con los resultados encontrados
