@@ -57,3 +57,23 @@
 * Se programó una escenario en Calabash que replica el error encontrado anteriormente en Calendula
 * Se programó una escenario en Calabash que replica el error encontrado anteriormente en Silectric
 * Se preparó la presentación con los resultados encontrados
+
+### Octubre 22
+* Se exploró mas a fondo la aplicación emmalabs
+* Se exploró mas a fondo la aplicación calendula
+* Se exploró mas a fondo la aplicación silectric
+
+### Octubre 29
+* Se decidió replicar un error encontrado en calendula grabando los pasos con espresso
+* Se agregaron la dependencias de espresso a calendula
+* Se realizó la primera grabación de los pasos para reproducir el error
+
+### Noviembre 5
+* Se decidió replicar un error encontrado en silectric grabando los pasos con espresso
+* Se agregaron la dependencias de espresso a silectric
+* Se realizó la primera grabación de los pasos para reproducir el error
+
+### Noviembre 12
+* Se decidió someter a calendula y silectric al monkey java creado en el taller 7
+* Se realizaron los ultimos ajustes a la presentación
+* Se preparó la exposición
