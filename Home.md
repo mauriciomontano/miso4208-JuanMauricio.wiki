@@ -77,3 +77,13 @@
 * Se decidió someter a calendula y silectric al monkey java creado en el taller 7
 * Se realizaron los ultimos ajustes a la presentación
 * Se preparó la exposición
+
+### Diciembre 3
+* Se realiza diseño del proyecto
+* Se propone usar java para implementar la solución
+* Inicia el desarrollo del proyecto
+
+### Diciembre 10
+* Finaliza el desarrollo
+* Se arreglan bugs
+* Se agregan validaciones
